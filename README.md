@@ -1,23 +1,20 @@
-# MensuCare-
+# MensuCare
+
 A menstrual cycle tracking app built using MIT App Inventor.
 
-
-# Period Tracker App
-
-## Overview
-Period Tracker is a mobile application designed to help users track their menstrual cycles, predict upcoming periods, monitor symptoms, and understand their reproductive health.
-
 ## Features
-- Track period dates
-- Predict next menstrual cycle
-- Record symptoms
-- Ovulation estimation
-- Period reminders
-- User-friendly interface
+- Period tracking
+- Cycle prediction
+- Symptom recording
+- Reminders
+- Health information
 
 ## Built With
 - MIT App Inventor
 - Android
 
-## Project File
-The `.aia` file contains the complete MIT App Inventor source code.
+## Installation
+Download the APK file and install it on an Android device.
+
+## Source Code
+The `.aia` file contains the complete MIT App Inventor project.
